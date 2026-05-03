@@ -1,0 +1,74 @@
+body {
+    
+    background: url('background-image.jpeg') no-repeat center center fixed;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.calculator {
+   
+    background: rgba(50, 50, 50, 0.6); 
+    backdrop-filter: blur(10px); 
+    padding: 20px;
+    border-radius: 2px;
+    border: 2px solid #333;
+    width: 350px;
+}
+
+.header-row {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+#display {
+    flex-grow: 1;
+    height: 50px;
+    background: rgba(100, 100, 100, 0.8);
+    border: 1px solid #444;
+    color: #000;
+    font-size: 24px;
+    text-align: right;
+    padding: 10px;
+}
+
+.btn-clear {
+    width: 60px;
+    background-color: #ffb366; 
+    border: 1px solid #999;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+}
+
+button {
+    height: 60px;
+    font-size: 20px;
+    border: 1px solid #666;
+    background: rgba(220, 220, 220, 0.8);
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: rgba(255, 255, 255, 0.9);
+}
+
+.btn-op {
+    background: rgba(230, 204, 179, 0.9); 
+}
+
+.btn-equal {
+    background-color: #4db8b8; 
+    color: #333;
+    font-weight: bold;
+}
